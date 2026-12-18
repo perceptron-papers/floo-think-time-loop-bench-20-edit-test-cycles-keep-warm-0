@@ -1,0 +1,161 @@
+{
+  "org": "floo-org",
+  "app": "perceptron-comparisons-1218",
+  "size": "small (1 vCPU, 512 MiB)",
+  "keep_warm_s": 0,
+  "cycles": 20,
+  "think_gap_s": 3.0,
+  "create_s": 0.88,
+  "exec_walls_s": [
+    0.536,
+    0.694,
+    0.421,
+    0.532,
+    0.475,
+    0.495,
+    0.52,
+    0.479,
+    0.477,
+    0.501,
+    0.656,
+    0.473,
+    0.521,
+    0.651,
+    0.617,
+    0.45,
+    0.405,
+    0.529,
+    0.506,
+    0.409
+  ],
+  "exec_sum_s": 10.347,
+  "exec_median_s": 0.504,
+  "exec_min_s": 0.405,
+  "exec_max_s": 0.694,
+  "total_wall_s": 67.352,
+  "ls_s": 0.456,
+  "ls_out": "{\"data\":{\"files\":[{\"name\":\"app.py\",\"size\":27,\"type\":\"file\"},{\"name\":\"counter.txt\",\"size\":2,\"type\":\"file\"},{\"name\":\"log.txt\",\"size\":231,\"type\":\"file\"}]},\"success\":true}",
+  "rows": [
+    {
+      "cycle": 1,
+      "exec_wall_s": 0.536,
+      "rc": 0,
+      "stdout": "{\"cycle\": 1, \"log_lines\": 1}"
+    },
+    {
+      "cycle": 2,
+      "exec_wall_s": 0.694,
+      "rc": 0,
+      "stdout": "{\"cycle\": 2, \"log_lines\": 2}"
+    },
+    {
+      "cycle": 3,
+      "exec_wall_s": 0.421,
+      "rc": 0,
+      "stdout": "{\"cycle\": 3, \"log_lines\": 3}"
+    },
+    {
+      "cycle": 4,
+      "exec_wall_s": 0.532,
+      "rc": 0,
+      "stdout": "{\"cycle\": 4, \"log_lines\": 4}"
+    },
+    {
+      "cycle": 5,
+      "exec_wall_s": 0.475,
+      "rc": 0,
+      "stdout": "{\"cycle\": 5, \"log_lines\": 5}"
+    },
+    {
+      "cycle": 6,
+      "exec_wall_s": 0.495,
+      "rc": 0,
+      "stdout": "{\"cycle\": 6, \"log_lines\": 6}"
+    },
+    {
+      "cycle": 7,
+      "exec_wall_s": 0.52,
+      "rc": 0,
+      "stdout": "{\"cycle\": 7, \"log_lines\": 7}"
+    },
+    {
+      "cycle": 8,
+      "exec_wall_s": 0.479,
+      "rc": 0,
+      "stdout": "{\"cycle\": 8, \"log_lines\": 8}"
+    },
+    {
+      "cycle": 9,
+      "exec_wall_s": 0.477,
+      "rc": 0,
+      "stdout": "{\"cycle\": 9, \"log_lines\": 9}"
+    },
+    {
+      "cycle": 10,
+      "exec_wall_s": 0.501,
+      "rc": 0,
+      "stdout": "{\"cycle\": 10, \"log_lines\": 10}"
+    },
+    {
+      "cycle": 11,
+      "exec_wall_s": 0.656,
+      "rc": 0,
+      "stdout": "{\"cycle\": 11, \"log_lines\": 11}"
+    },
+    {
+      "cycle": 12,
+      "exec_wall_s": 0.473,
+      "rc": 0,
+      "stdout": "{\"cycle\": 12, \"log_lines\": 12}"
+    },
+    {
+      "cycle": 13,
+      "exec_wall_s": 0.521,
+      "rc": 0,
+      "stdout": "{\"cycle\": 13, \"log_lines\": 13}"
+    },
+    {
+      "cycle": 14,
+      "exec_wall_s": 0.651,
+      "rc": 0,
+      "stdout": "{\"cycle\": 14, \"log_lines\": 14}"
+    },
+    {
+      "cycle": 15,
+      "exec_wall_s": 0.617,
+      "rc": 0,
+      "stdout": "{\"cycle\": 15, \"log_lines\": 15}"
+    },
+    {
+      "cycle": 16,
+      "exec_wall_s": 0.45,
+      "rc": 0,
+      "stdout": "{\"cycle\": 16, \"log_lines\": 16}"
+    },
+    {
+      "cycle": 17,
+      "exec_wall_s": 0.405,
+      "rc": 0,
+      "stdout": "{\"cycle\": 17, \"log_lines\": 17}"
+    },
+    {
+      "cycle": 18,
+      "exec_wall_s": 0.529,
+      "rc": 0,
+      "stdout": "{\"cycle\": 18, \"log_lines\": 18}"
+    },
+    {
+      "cycle": 19,
+      "exec_wall_s": 0.506,
+      "rc": 0,
+      "stdout": "{\"cycle\": 19, \"log_lines\": 19}"
+    },
+    {
+      "cycle": 20,
+      "exec_wall_s": 0.409,
+      "rc": 0,
+      "stdout": "{\"cycle\": 20, \"log_lines\": 20}"
+    }
+  ],
+  "terminate_s": 0.536
+}
